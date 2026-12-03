@@ -2,5 +2,5 @@ name = "cfnew"
 main = "_worker.js"
 compatibility_date = "2026-01-20"
 [[kv_namespaces]]
-binding = "c"
+binding = "C"
 id = "24aaea921b1f42f2b320674ccbbf8745"
