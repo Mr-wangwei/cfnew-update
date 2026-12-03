@@ -4,3 +4,5 @@ compatibility_date = "2026-01-20"
 [[kv_namespaces]]
 binding = "C"
 id = "24aaea921b1f42f2b320674ccbbf8745"
+[vars]
+U = "d285808b-85d1-421d-8dd2-96f810cbf92e"
